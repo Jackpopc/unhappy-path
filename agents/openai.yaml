@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unhappy Path"
+  short_description: "Exercise failure states and recovery paths in web application..."
+  default_prompt: "Use $unhappy-path to test this form's failure states and recovery behavior."
